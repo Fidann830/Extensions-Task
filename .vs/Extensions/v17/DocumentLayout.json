@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Desktop\\ExtensionsTask\\Extensions\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|c:\\users\\hp\\onedrive\\desktop\\extensionstask\\extensions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|c:\\users\\hp\\onedrive\\desktop\\extensionstask\\extensions\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|solutionrelative:helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|c:\\users\\hp\\onedrive\\desktop\\extensionstask\\extensions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB65ACA4-1825-473E-A1CE-FCA5CFB83E28}|Extensions.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,30 +18,30 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Helper.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\ExtensionsTask\\Extensions\\Helper.cs",
               "RelativeDocumentMoniker": "Helper.cs",
               "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\ExtensionsTask\\Extensions\\Helper.cs",
               "RelativeToolTip": "Helper.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAwwIMAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAgwIgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-31T02:57:54.107Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Desktop\\ExtensionsTask\\Extensions\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\HP\\OneDrive\\Desktop\\ExtensionsTask\\Extensions\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAywA4AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvw4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-31T02:57:23.536Z",
               "EditorCaption": ""

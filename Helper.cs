@@ -133,18 +133,6 @@ namespace Extensions
             return sba.ToString();
         }
 
-        //public static string CustomSubstring(this string text, int startindex, int length)
-        //{
-        //    if (text == null || startindex < 0 || startindex > text.Length || length < 0 || startindex + length > text.Length)
-        //        return "Uncorrect indexes";
-        //    string result = "";
-        //    for (int i = startindex; i < length; i++)
-        //    {
-        //        result += text[i];
-
-        //    }
-        //    return result;
-        //}
 
 
     }
