@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\bin\Debug\net8.0\Extensions.exe
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\bin\Debug\net8.0\Extensions.deps.json
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\bin\Debug\net8.0\Extensions.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\bin\Debug\net8.0\Extensions.dll
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\bin\Debug\net8.0\Extensions.pdb
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.dll
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\refint\Extensions.dll
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.pdb
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\Extensions.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\ExtensionsTask\Extensions\obj\Debug\net8.0\ref\Extensions.dll
